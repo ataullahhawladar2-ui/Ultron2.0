@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON 20.0",
+  "description": "Voice assistant with Fluid Bio-Glow visualizer, Gemini Live audio, offline wake word, and guarded phone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
